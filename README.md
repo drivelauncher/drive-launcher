@@ -8,6 +8,8 @@
 
 **Обсуждение и вопросы:** [тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1130774)
 
+**Автор:** Heroiks5 ([4PDA](https://4pda.to/forum/index.php?showtopic=1130774))
+
 ![Главный экран](screen-1.png)
 
 ## Что умеет
